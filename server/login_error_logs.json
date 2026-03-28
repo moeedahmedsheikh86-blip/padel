@@ -1,0 +1,352 @@
+﻿[
+  {
+    "httpRequest": {
+      "latency": "0.024814309s",
+      "protocol": "HTTP/1.1",
+      "referer": "https://admin.whatsapp4padel.com/",
+      "remoteIp": "81.104.83.207",
+      "requestMethod": "POST",
+      "requestSize": "828",
+      "requestUrl": "https://api.whatsapp4padel.com/api/auth/login",
+      "responseSize": "250",
+      "serverIp": "142.250.140.121",
+      "status": 500,
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+    },
+    "insertId": "695187c90007bbb447945ba0",
+    "labels": {
+      "instanceId": "0007e26d68169dd047218ec39cba454a7e68bf36b37c1bf2a27199a76e9972aa4a4ee2908788b91b584a958cc2c896e939d9703bf8f08cf14a91ee60f63ab80ec02226526860d77ce3bd17d9f5fed9"
+    },
+    "logName": "projects/padel-booking-platofrm/logs/run.googleapis.com%2Frequests",
+    "receiveTimestamp": "2025-12-28T19:40:57.829811297Z",
+    "resource": {
+      "labels": {
+        "configuration_name": "padel-server",
+        "location": "us-central1",
+        "project_id": "padel-booking-platofrm",
+        "revision_name": "padel-server-00031-4hf",
+        "service_name": "padel-server"
+      },
+      "type": "cloud_run_revision"
+    },
+    "severity": "ERROR",
+    "spanId": "bd1612e9ed173319",
+    "timestamp": "2025-12-28T19:40:57.480806Z",
+    "trace": "projects/padel-booking-platofrm/traces/3d452dca0576ddab7b8b32409a32203e"
+  },
+  {
+    "httpRequest": {
+      "latency": "0.026378629s",
+      "protocol": "HTTP/1.1",
+      "referer": "https://admin.whatsapp4padel.com/",
+      "remoteIp": "81.104.83.207",
+      "requestMethod": "POST",
+      "requestSize": "829",
+      "requestUrl": "https://api.whatsapp4padel.com/api/auth/login",
+      "responseSize": "250",
+      "serverIp": "142.250.140.121",
+      "status": 500,
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+    },
+    "insertId": "695187c7000f2c25ae62677c",
+    "labels": {
+      "instanceId": "0007e26d68169dd047218ec39cba454a7e68bf36b37c1bf2a27199a76e9972aa4a4ee2908788b91b584a958cc2c896e939d9703bf8f08cf14a91ee60f63ab80ec02226526860d77ce3bd17d9f5fed9"
+    },
+    "logName": "projects/padel-booking-platofrm/logs/run.googleapis.com%2Frequests",
+    "receiveTimestamp": "2025-12-28T19:40:56.165362792Z",
+    "resource": {
+      "labels": {
+        "configuration_name": "padel-server",
+        "location": "us-central1",
+        "project_id": "padel-booking-platofrm",
+        "revision_name": "padel-server-00031-4hf",
+        "service_name": "padel-server"
+      },
+      "type": "cloud_run_revision"
+    },
+    "severity": "ERROR",
+    "spanId": "b87efea273bfb640",
+    "timestamp": "2025-12-28T19:40:55.966691Z",
+    "trace": "projects/padel-booking-platofrm/traces/f9d86fe91c9b67d27b8b32409a322e64"
+  },
+  {
+    "httpRequest": {
+      "latency": "0.025569660s",
+      "protocol": "HTTP/1.1",
+      "referer": "https://admin.whatsapp4padel.com/",
+      "remoteIp": "81.104.83.207",
+      "requestMethod": "POST",
+      "requestSize": "827",
+      "requestUrl": "https://api.whatsapp4padel.com/api/auth/login",
+      "responseSize": "250",
+      "serverIp": "142.250.140.121",
+      "status": 500,
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+    },
+    "insertId": "695187b8000107daafba15fa",
+    "labels": {
+      "instanceId": "0007e26d68169dd047218ec39cba454a7e68bf36b37c1bf2a27199a76e9972aa4a4ee2908788b91b584a958cc2c896e939d9703bf8f08cf14a91ee60f63ab80ec02226526860d77ce3bd17d9f5fed9"
+    },
+    "logName": "projects/padel-booking-platofrm/logs/run.googleapis.com%2Frequests",
+    "receiveTimestamp": "2025-12-28T19:40:40.240045318Z",
+    "resource": {
+      "labels": {
+        "configuration_name": "padel-server",
+        "location": "us-central1",
+        "project_id": "padel-booking-platofrm",
+        "revision_name": "padel-server-00031-4hf",
+        "service_name": "padel-server"
+      },
+      "type": "cloud_run_revision"
+    },
+    "severity": "ERROR",
+    "spanId": "d7354d572397c530",
+    "timestamp": "2025-12-28T19:40:40.040845Z",
+    "trace": "projects/padel-booking-platofrm/traces/c673b840edfa81271cc5942fce600111"
+  },
+  {
+    "httpRequest": {
+      "latency": "0.027861888s",
+      "protocol": "HTTP/1.1",
+      "referer": "https://admin.whatsapp4padel.com/",
+      "remoteIp": "81.104.83.207",
+      "requestMethod": "POST",
+      "requestSize": "828",
+      "requestUrl": "https://api.whatsapp4padel.com/api/auth/login",
+      "responseSize": "250",
+      "serverIp": "142.250.140.121",
+      "status": 500,
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+    },
+    "insertId": "695187a1000b8d77375a8116",
+    "labels": {
+      "instanceId": "0007e26d68169dd047218ec39cba454a7e68bf36b37c1bf2a27199a76e9972aa4a4ee2908788b91b584a958cc2c896e939d9703bf8f08cf14a91ee60f63ab80ec02226526860d77ce3bd17d9f5fed9"
+    },
+    "logName": "projects/padel-booking-platofrm/logs/run.googleapis.com%2Frequests",
+    "receiveTimestamp": "2025-12-28T19:40:17.827377151Z",
+    "resource": {
+      "labels": {
+        "configuration_name": "padel-server",
+        "location": "us-central1",
+        "project_id": "padel-booking-platofrm",
+        "revision_name": "padel-server-00031-4hf",
+        "service_name": "padel-server"
+      },
+      "type": "cloud_run_revision"
+    },
+    "severity": "ERROR",
+    "spanId": "be6479f0bbb9e04c",
+    "timestamp": "2025-12-28T19:40:17.727918Z",
+    "trace": "projects/padel-booking-platofrm/traces/718eecad2c4994fb794db100cbe49687"
+  },
+  {
+    "httpRequest": {
+      "latency": "0.031321519s",
+      "protocol": "HTTP/1.1",
+      "referer": "https://admin.whatsapp4padel.com/",
+      "remoteIp": "81.104.83.207",
+      "requestMethod": "POST",
+      "requestSize": "827",
+      "requestUrl": "https://api.whatsapp4padel.com/api/auth/login",
+      "responseSize": "250",
+      "serverIp": "142.250.140.121",
+      "status": 500,
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+    },
+    "insertId": "6951879e00088b7502d47692",
+    "labels": {
+      "instanceId": "0007e26d68169dd047218ec39cba454a7e68bf36b37c1bf2a27199a76e9972aa4a4ee2908788b91b584a958cc2c896e939d9703bf8f08cf14a91ee60f63ab80ec02226526860d77ce3bd17d9f5fed9"
+    },
+    "logName": "projects/padel-booking-platofrm/logs/run.googleapis.com%2Frequests",
+    "receiveTimestamp": "2025-12-28T19:40:14.830814063Z",
+    "resource": {
+      "labels": {
+        "configuration_name": "padel-server",
+        "location": "us-central1",
+        "project_id": "padel-booking-platofrm",
+        "revision_name": "padel-server-00031-4hf",
+        "service_name": "padel-server"
+      },
+      "type": "cloud_run_revision"
+    },
+    "severity": "ERROR",
+    "spanId": "f0fa1929a848ff7b",
+    "timestamp": "2025-12-28T19:40:14.527279Z",
+    "trace": "projects/padel-booking-platofrm/traces/0764d03229f5994d794db100cbe4958a"
+  },
+  {
+    "httpRequest": {
+      "latency": "0.048385421s",
+      "protocol": "HTTP/1.1",
+      "referer": "https://admin.whatsapp4padel.com/",
+      "remoteIp": "81.104.83.207",
+      "requestMethod": "POST",
+      "requestSize": "828",
+      "requestUrl": "https://api.whatsapp4padel.com/api/auth/login",
+      "responseSize": "250",
+      "serverIp": "142.250.140.121",
+      "status": 500,
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+    },
+    "insertId": "6951879b0001258d3367c4e1",
+    "labels": {
+      "instanceId": "0007e26d68169dd047218ec39cba454a7e68bf36b37c1bf2a27199a76e9972aa4a4ee2908788b91b584a958cc2c896e939d9703bf8f08cf14a91ee60f63ab80ec02226526860d77ce3bd17d9f5fed9"
+    },
+    "logName": "projects/padel-booking-platofrm/logs/run.googleapis.com%2Frequests",
+    "receiveTimestamp": "2025-12-28T19:40:11.167813213Z",
+    "resource": {
+      "labels": {
+        "configuration_name": "padel-server",
+        "location": "us-central1",
+        "project_id": "padel-booking-platofrm",
+        "revision_name": "padel-server-00031-4hf",
+        "service_name": "padel-server"
+      },
+      "type": "cloud_run_revision"
+    },
+    "severity": "ERROR",
+    "spanId": "ca4284feb6326634",
+    "timestamp": "2025-12-28T19:40:11.025638Z",
+    "trace": "projects/padel-booking-platofrm/traces/355e8cd8a7d3f1dd794db100cbe49d85"
+  },
+  {
+    "httpRequest": {
+      "latency": "0.025632450s",
+      "protocol": "HTTP/1.1",
+      "referer": "https://admin.whatsapp4padel.com/",
+      "remoteIp": "81.104.83.207",
+      "requestMethod": "GET",
+      "requestSize": "1110",
+      "requestUrl": "https://api.whatsapp4padel.com/api/auth/me",
+      "responseSize": "259",
+      "serverIp": "142.250.140.121",
+      "status": 500,
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+    },
+    "insertId": "6951879900088a62d1ccf8d7",
+    "labels": {
+      "instanceId": "0007e26d68169dd047218ec39cba454a7e68bf36b37c1bf2a27199a76e9972aa4a4ee2908788b91b584a958cc2c896e939d9703bf8f08cf14a91ee60f63ab80ec02226526860d77ce3bd17d9f5fed9"
+    },
+    "logName": "projects/padel-booking-platofrm/logs/run.googleapis.com%2Frequests",
+    "receiveTimestamp": "2025-12-28T19:40:09.834821344Z",
+    "resource": {
+      "labels": {
+        "configuration_name": "padel-server",
+        "location": "us-central1",
+        "project_id": "padel-booking-platofrm",
+        "revision_name": "padel-server-00031-4hf",
+        "service_name": "padel-server"
+      },
+      "type": "cloud_run_revision"
+    },
+    "severity": "ERROR",
+    "spanId": "a37fba564f03d886",
+    "timestamp": "2025-12-28T19:40:09.533173Z",
+    "trace": "projects/padel-booking-platofrm/traces/17a3ef3e496c9215ed67f6d886c2c2dd"
+  },
+  {
+    "httpRequest": {
+      "latency": "0.032548682s",
+      "protocol": "HTTP/1.1",
+      "referer": "https://admin.whatsapp4padel.com/",
+      "remoteIp": "81.104.83.207",
+      "requestMethod": "GET",
+      "requestSize": "1112",
+      "requestUrl": "https://api.whatsapp4padel.com/api/customers",
+      "responseSize": "259",
+      "serverIp": "142.250.140.121",
+      "status": 500,
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+    },
+    "insertId": "695187980000140ac078ac31",
+    "labels": {
+      "instanceId": "0007e26d68169dd047218ec39cba454a7e68bf36b37c1bf2a27199a76e9972aa4a4ee2908788b91b584a958cc2c896e939d9703bf8f08cf14a91ee60f63ab80ec02226526860d77ce3bd17d9f5fed9"
+    },
+    "logName": "projects/padel-booking-platofrm/logs/run.googleapis.com%2Frequests",
+    "receiveTimestamp": "2025-12-28T19:40:08.170521383Z",
+    "resource": {
+      "labels": {
+        "configuration_name": "padel-server",
+        "location": "us-central1",
+        "project_id": "padel-booking-platofrm",
+        "revision_name": "padel-server-00031-4hf",
+        "service_name": "padel-server"
+      },
+      "type": "cloud_run_revision"
+    },
+    "severity": "ERROR",
+    "spanId": "78a4714e7aaa19bb",
+    "timestamp": "2025-12-28T19:40:07.971503Z",
+    "trace": "projects/padel-booking-platofrm/traces/018bfbf49ec54f40ed67f6d886c2c7ec"
+  },
+  {
+    "httpRequest": {
+      "latency": "0.035525439s",
+      "protocol": "HTTP/1.1",
+      "referer": "https://admin.whatsapp4padel.com/",
+      "remoteIp": "81.104.83.207",
+      "requestMethod": "GET",
+      "requestSize": "1109",
+      "requestUrl": "https://api.whatsapp4padel.com/api/courts",
+      "responseSize": "259",
+      "serverIp": "142.250.140.121",
+      "status": 500,
+      "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/143.0.0.0 Safari/537.36"
+    },
+    "insertId": "6951873500095e79effd7890",
+    "labels": {
+      "instanceId": "0007e26d68169dd047218ec39cba454a7e68bf36b37c1bf2a27199a76e9972aa4a4ee2908788b91b584a958cc2c896e939d9703bf8f08cf14a91ee60f63ab80ec02226526860d77ce3bd17d9f5fed9"
+    },
+    "logName": "projects/padel-booking-platofrm/logs/run.googleapis.com%2Frequests",
+    "receiveTimestamp": "2025-12-28T19:38:29.664172029Z",
+    "resource": {
+      "labels": {
+        "configuration_name": "padel-server",
+        "location": "us-central1",
+        "project_id": "padel-booking-platofrm",
+        "revision_name": "padel-server-00031-4hf",
+        "service_name": "padel-server"
+      },
+      "type": "cloud_run_revision"
+    },
+    "severity": "ERROR",
+    "spanId": "e49b0e81621d1a42",
+    "timestamp": "2025-12-28T19:38:29.576700Z",
+    "trace": "projects/padel-booking-platofrm/traces/b17e5725391719f0f34bf204ba2b811e"
+  },
+  {
+    "httpRequest": {
+      "latency": "0.492528026s",
+      "protocol": "HTTP/1.1",
+      "remoteIp": "81.104.83.207",
+      "requestMethod": "POST",
+      "requestSize": "916",
+      "requestUrl": "https://api.whatsapp4padel.com/api/bookings",
+      "responseSize": "262",
+      "serverIp": "192.178.223.121",
+      "status": 500,
+      "userAgent": "PostmanRuntime/7.49.1"
+    },
+    "insertId": "69517d48000dcb55ca743215",
+    "labels": {
+      "instanceId": "0007e26d683bd0f0c1e9da21fc1480cdb56c962fee8d533ea386ba948bc6c53a0699016d16d3a1dd79dc282cbfe80545c9cab05ba52953478991cb8377708b4e64d3744beb35a341499a7dc3e31718"
+    },
+    "logName": "projects/padel-booking-platofrm/logs/run.googleapis.com%2Frequests",
+    "receiveTimestamp": "2025-12-28T18:56:08.908204468Z",
+    "resource": {
+      "labels": {
+        "configuration_name": "padel-server",
+        "location": "us-central1",
+        "project_id": "padel-booking-platofrm",
+        "revision_name": "padel-server-00031-4hf",
+        "service_name": "padel-server"
+      },
+      "type": "cloud_run_revision"
+    },
+    "severity": "ERROR",
+    "spanId": "86a923d3f9ab2225",
+    "timestamp": "2025-12-28T18:56:08.404648Z",
+    "trace": "projects/padel-booking-platofrm/traces/0ad9eb321dc8357122a3ab8ac05f8f00",
+    "traceSampled": true
+  }
+]

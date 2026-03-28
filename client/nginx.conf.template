@@ -1,0 +1,21 @@
+server {
+    listen ${PORT};
+    
+    location / {
+        root /usr/share/nginx/html;
+        index index.html index.htm;
+        try_files $uri $uri/ /index.html;
+    }
+
+    # Proxy API requests to the backend server
+    # This assumes the backend is accessible at a specific URL
+    # Or we can handle this via the frontend code using VITE_API_URL
+    location /api {
+        proxy_pass ${API_URL};
+        proxy_http_version 1.1;
+        proxy_set_header Upgrade $http_upgrade;
+        proxy_set_header Connection 'upgrade';
+        proxy_set_header Host $host;
+        proxy_cache_bypass $http_upgrade;
+    }
+}
